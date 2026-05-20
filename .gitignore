@@ -1,0 +1,11 @@
+# Ignore everything
+*
+
+# But not directories (so git can descend into them)
+!*/
+
+# And not Python files
+!*.py
+
+# And not .gitignore itself
+!.gitignore
